@@ -310,8 +310,7 @@ p{color:var(--muted)}
 .ai-platforms .platforms-intro{max-width:750px;margin:0;color:var(--muted);font-size:.98rem;line-height:1.85}
 .platforms-groups{border-top:1px solid var(--line)}
 .platforms-group{display:grid;grid-template-columns:minmax(220px, .42fr) 1fr;gap:32px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.platforms-group-heading>span{font:500 .63rem/1.6 var(--mono);letter-spacing:.12em;color:var(--cyan)}
-.platforms-group-heading h3{margin:5px 0 0;font-size:1.03rem;font-weight:600;letter-spacing:-.01em}
+.platforms-group-heading h3{margin:0;font-size:1.12rem;font-weight:600;letter-spacing:-.01em}
 .platforms-names{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:5px 20px;margin:0;padding:0}
 .platforms-names li{color:#ddebf4;font-weight:520;font-size:1.02rem;line-height:1.9;white-space:nowrap}
 .platforms-note{max-width:950px;font-size:.77rem;line-height:1.7;color:#8da8ba;margin:18px 0 0}
@@ -324,10 +323,6 @@ p{color:var(--muted)}
 
 
 /* Simplified Specialization taxonomy: category names replace numeric markers. */
-.specialization-eyebrow {
-  font-size: .88rem;
-  letter-spacing: .14em;
-}
 .expertise-row .expertise-label {
   font: 600 1rem/1.45 var(--mono);
   letter-spacing: .07em;
