@@ -276,3 +276,28 @@ p{color:var(--muted)}
     width: min(100%, 330px);
   }
 }
+
+
+/* Approved: present Almost Home key art directly on the homepage, without a frame. */
+#featured .feature-media {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+#featured .feature-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+#featured .media-topline,
+#featured .feature-media-credit {
+  display: none;
+}
