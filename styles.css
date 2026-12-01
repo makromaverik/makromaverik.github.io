@@ -236,3 +236,43 @@ p{color:var(--muted)}
 
 /* Deployment polish: avoid duplicate identity labels beside the approved dark mark. */
 .corner-br{display:none}
+
+
+/* Homepage refinement: free-standing orbital logo, without a card frame. */
+.hero .brand-visual {
+  min-height: 0;
+  padding: 12px 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.hero .brand-visual::before,
+.hero .brand-visual::after {
+  content: none;
+  display: none;
+}
+.hero .brand-visual .data-corner,
+.hero .brand-visual .brand-visual-foot {
+  display: none;
+}
+.hero .brand-visual-inner {
+  width: min(100%, 410px);
+}
+@media (max-width: 850px) {
+  .hero .brand-visual {
+    padding: 18px 0 28px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 620px) {
+  .hero .brand-visual {
+    min-height: 0;
+    padding: 10px 0 25px;
+    margin-top: 0;
+  }
+  .hero .brand-visual-inner {
+    width: min(100%, 330px);
+  }
+}
