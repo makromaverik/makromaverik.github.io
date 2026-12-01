@@ -367,3 +367,44 @@ p{color:var(--muted)}
   }
   .experience-item { max-width: 700px; }
 }
+
+/* Business presentation refinement: editorial labels instead of numbered sections. */
+.editorial-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: .74rem;
+  letter-spacing: .12em;
+}
+.editorial-kicker::before {
+  content: '';
+  display: inline-block;
+  flex: 0 0 19px;
+  width: 19px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--cyan);
+  opacity: .84;
+}
+.cap-index {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .095em;
+  color: #8ebed3;
+}
+.philosophy-steps article > span {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  margin-bottom: 41px;
+}
+#observations .obs-stage {
+  grid-template-columns: minmax(0, 1fr) 92px;
+  gap: 18px;
+}
+@media (max-width: 620px) {
+  .editorial-kicker { font-size: .66rem; gap: 10px; }
+  .editorial-kicker::before { width: 16px; flex-basis: 16px; }
+  .cap-index { font-size: .68rem; }
+  #observations .obs-stage { grid-template-columns: minmax(0, 1fr) 85px; gap: 14px; }
+}
