@@ -321,3 +321,20 @@ p{color:var(--muted)}
   .platforms-names{gap:4px 17px}
   .platforms-names li{font-size:.98rem}
 }
+
+
+/* Simplified Specialization taxonomy: category names replace numeric markers. */
+.specialization-eyebrow {
+  font-size: .88rem;
+  letter-spacing: .14em;
+}
+.expertise-row .expertise-label {
+  font: 600 1rem/1.45 var(--mono);
+  letter-spacing: .07em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 620px) {
+  .expertise-row .expertise-label { font-size: .98rem; }
+}
